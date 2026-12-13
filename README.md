@@ -9,8 +9,10 @@ It contains the solvers, symbolic-verification scripts, unrounded numerical data
 scripts behind every number and figure in the paper, as listed in its Data Availability
 statement. The companion axial Reissner–Nordström paper is arXiv:2610.38742.
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
-<!-- Replace XXXXXXX with the Zenodo record number after the first release. -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25166181.svg)](https://doi.org/10.5281/zenodo.25166181)
+
+**Author:** Abhishek Rout, University of South Carolina
+([ORCID 0009-0009-1118-1007](https://orcid.org/0009-0009-1118-1007))
 
 ## Headline results reproduced here
 
@@ -187,7 +189,25 @@ its output compared with the archived data and the paper:
 
 ## Citation
 
-Please cite the paper and this archive (see `CITATION.cff`; Zenodo provides the DOI).
+Please cite the paper and this archive:
+
+> A. Rout, *Code and data for: Rotation-induced isospectrality breaking of charged black holes in
+> dynamical Chern–Simons gravity* (v1.0.0), Zenodo (2026),
+> [doi:10.5281/zenodo.25166181](https://doi.org/10.5281/zenodo.25166181).
+
+```bibtex
+@software{Rout2026_KNdCS_code,
+  author    = {Rout, Abhishek},
+  title     = {Code and data for: Rotation-induced isospectrality breaking of charged black holes in dynamical {Chern--Simons} gravity},
+  year      = {2026},
+  publisher = {Zenodo},
+  version   = {v1.0.0},
+  doi       = {10.5281/zenodo.25166181},
+  url       = {https://doi.org/10.5281/zenodo.25166181}
+}
+```
+
+GitHub's "Cite this repository" button uses `CITATION.cff`.
 
 ## License
 

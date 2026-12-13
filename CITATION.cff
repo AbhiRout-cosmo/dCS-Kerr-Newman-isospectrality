@@ -1,14 +1,19 @@
 cff-version: 1.2.0
-message: "If you use this code or data, please cite the paper and this archive."
+message: "If you use this code or data, please cite the paper and this archive (doi:10.5281/zenodo.25166181)."
 title: "Code and data for: Rotation-induced isospectrality breaking of charged black holes in dynamical Chern-Simons gravity"
 type: software
 authors:
   - family-names: Rout
     given-names: Abhishek
     affiliation: "Department of Physics and Astronomy, University of South Carolina"
-    # orcid: "https://orcid.org/0000-0000-0000-0000"
-version: "1.0.0"
+    orcid: "https://orcid.org/0009-0009-1118-1007"
+version: "v1.0.0"
 date-released: "2026-12-12"
+doi: "10.5281/zenodo.25166181"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25166181"
+    description: "Zenodo archive of this release"
 license: [MIT, CC-BY-4.0]
 repository-code: "https://github.com/<github-user>/dcs-kerr-newman-isospectrality"
 keywords:
