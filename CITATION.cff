@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this archive."
+title: "Code and data for: Rotation-induced isospectrality breaking of charged black holes in dynamical Chern-Simons gravity"
+type: software
+authors:
+  - family-names: Rout
+    given-names: Abhishek
+    affiliation: "Department of Physics and Astronomy, University of South Carolina"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/<github-user>/dcs-kerr-newman-isospectrality"
+keywords:
+  - dynamical Chern-Simons gravity
+  - quasinormal modes
+  - isospectrality
+  - Kerr-Newman
+  - Reissner-Nordstrom
+  - black hole spectroscopy
+  - Leaver continued fraction
+references:
+  - type: article
+    authors:
+      - family-names: Rout
+        given-names: Abhishek
+    title: "Rotation-induced isospectrality breaking of charged black holes in dynamical Chern-Simons gravity"
+    year: 2026
+  - type: article
+    authors:
+      - family-names: Rout
+        given-names: Abhishek
+    title: "Isospectrality breaking in the axial quasinormal modes of Reissner-Nordstrom black holes in dynamical Chern-Simons gravity"
+    year: 2026
+    identifiers:
+      - type: other
+        value: "arXiv:2610.38742"

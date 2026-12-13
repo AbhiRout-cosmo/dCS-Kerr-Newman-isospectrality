@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pkl
+*.log
+.ipynb_checkpoints/
+.DS_Store
+# outputs written by scripts in their own folder
+numerics/*.csv
+numerics/*.json
+validation/*.json
+symbolic/**/*.log

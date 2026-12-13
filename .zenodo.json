@@ -1,0 +1,13 @@
+{
+  "title": "Code and data for: Rotation-induced isospectrality breaking of charged black holes in dynamical Chern-Simons gravity",
+  "upload_type": "software",
+  "description": "Reproducibility package: Leaver continued-fraction and complex-scaling solvers, symbolic (SymPy) verification of the source weights and change of field variables, unrounded numerical data (charge sweep, baseline spectra, direct-validation and scaling-angle scans, recurrence coefficients) and figure-generation scripts for the paper on the rotation-induced polar quasinormal-mode shift of slowly rotating, weakly charged black holes in dynamical Chern-Simons gravity.",
+  "creators": [
+    {"name": "Rout, Abhishek", "affiliation": "University of South Carolina"}
+  ],
+  "license": "MIT",
+  "keywords": ["dynamical Chern-Simons gravity", "quasinormal modes", "isospectrality", "Kerr-Newman", "Reissner-Nordstrom", "black hole spectroscopy"],
+  "related_identifiers": [
+    {"identifier": "arXiv:2610.38742", "relation": "references", "scheme": "arxiv"}
+  ]
+}
