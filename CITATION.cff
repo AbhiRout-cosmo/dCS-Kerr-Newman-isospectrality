@@ -7,8 +7,8 @@ authors:
     given-names: Abhishek
     affiliation: "Department of Physics and Astronomy, University of South Carolina"
     orcid: "https://orcid.org/0009-0009-1118-1007"
-version: "v1.0.0"
-date-released: "2026-12-12"
+version: "v1.1.0"
+date-released: "2026-12-15"
 doi: "10.5281/zenodo.25166181"
 identifiers:
   - type: doi
