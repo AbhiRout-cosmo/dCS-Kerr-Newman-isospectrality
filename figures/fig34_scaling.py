@@ -9,8 +9,8 @@ W={'b':'#0072B2','o':'#D55E00','g':'#009E73'}
 fig,(a,b)=plt.subplots(2,1,figsize=(3.4,4.3))
 # (a) spin scaling, normalised to the axial shift (contravariant partition): |dw+_mix/dw-| = 0.68 chi^2
 chi=np.linspace(0,0.6,200); R=0.68
-a.plot(chi,np.ones_like(chi),'-',color=W['o'],lw=1.5,label=r'axial $|\delta\omega^{-}|\propto\zeta$')
-a.plot(chi,R*chi**2,'--',color=W['b'],lw=1.6,label=r'polar mixing $|\delta\omega^{+}_{\rm mix}|\propto\chi^{2}\zeta$')
+a.plot(chi,np.ones_like(chi),'-',color=W['o'],lw=1.5,label=r'axial reference ($=1$)')
+a.plot(chi,R*chi**2,'--',color=W['b'],lw=1.6,label=r'polar mixing $|\delta\omega^{+}_{\rm mix}/\delta\omega^{-}|$')
 a.set_xlabel(r'$\chi=a/M$'); a.set_ylabel(r'$|\delta\omega|\,/\,|\delta\omega^{-}|$')
 a.set_xlim(0,0.6); a.set_ylim(0,1.25); a.legend(fontsize=7.5,loc='center left',bbox_to_anchor=(0.0,0.62)); a.grid(alpha=0.25,lw=0.5)
 a.text(0.02,0.92,'(a)',transform=a.transAxes,fontweight='bold')
