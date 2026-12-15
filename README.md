@@ -197,7 +197,7 @@ Please cite the paper and this archive:
 
 > A. Rout, *Code and data for: Rotation-induced isospectrality breaking of charged black holes in
 > dynamical Chern–Simons gravity*, Zenodo (2026),
-> [doi:10.5281/zenodo.25166181](https://doi.org/10.5281/zenodo.25166180).
+> [doi:10.5281/zenodo.25166180](https://doi.org/10.5281/zenodo.25166180).
 
 ```bibtex
 @software{Rout2026_KNdCS_code,
