@@ -135,6 +135,8 @@ run times on one core:
 
 ```bash
 python appB7_kmap_check.py               # App. B7 k_{μν} map (seconds)
+python appB7_gauge_check.py              # App. B7 gauge step: G-only non-RW amplitude, δG[£ξg]=0,
+                                         # App. C identity with gauge-invariant Ψ_even (~10 min; output in .out)
 python linY.py                           # builds GY.pkl: RW-gauge δG_ab with generic Y(θ) (~1 min)
 python exact.py                          # all eight weights, exact in L at rational test points
 python ident2.py                         # 30-digit diagnostics of the TF projection, L = 6…132 and non-integer L
@@ -182,6 +184,8 @@ its output compared with the archived data and the paper:
 * `recurrence/rn_bands.py`: `rn_recurrence.txt` reproduced identically.
 * `validation/*`: regenerated JSON identical to `data/validation/` to ≤ 2 × 10⁻¹¹.
 * All six figure scripts: pixel-identical to the figures in the paper.
+* `appB7_gauge_check.py`: generated polar components leave Regge–Wheeler gauge only through G; δG[£_ξ g] = 0;
+  App. C identity holds with the gauge-invariant Ψ_even (ℓ = 1, 3 → ℓ′ = 2, off shell); fails with G dropped.
 * Symbolic: App. B7 map (all components True), exact weights (residual 0, symbolic in L),
   𝒟 rebuilt end to end (S + ref = 0 for 3→2 and 1→2), field-variable ratios, κ normalisation.
   The full jet-coefficient cancellation (`jet2.py` + `jet4.py` over all 15 jets, ≈1 h) was run
@@ -192,7 +196,7 @@ its output compared with the archived data and the paper:
 Please cite the paper and this archive:
 
 > A. Rout, *Code and data for: Rotation-induced isospectrality breaking of charged black holes in
-> dynamical Chern–Simons gravity* (v1.0.0), Zenodo (2026),
+> dynamical Chern–Simons gravity*, Zenodo (2026),
 > [doi:10.5281/zenodo.25166181](https://doi.org/10.5281/zenodo.25166181).
 
 ```bibtex
@@ -201,7 +205,6 @@ Please cite the paper and this archive:
   title     = {Code and data for: Rotation-induced isospectrality breaking of charged black holes in dynamical {Chern--Simons} gravity},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {v1.0.0},
   doi       = {10.5281/zenodo.25166181},
   url       = {https://doi.org/10.5281/zenodo.25166181}
 }
