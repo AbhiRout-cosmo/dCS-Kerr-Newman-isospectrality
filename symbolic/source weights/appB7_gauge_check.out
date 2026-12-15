@@ -1,0 +1,23 @@
+0. App. C identity, arbitrary RW (H0,H1,H2,K): residual == 0 : True   (98s)
+
+l=3 -> l'=2:  H0=48*M*h0(r)/(7*r**2*(-2*M + r))  H1=24*M*h1(r)/(7*r**3)  H2=0  K=-24*M*h0(r)/(7*r**2*(-2*M + r))  G=-4*M*h0(r)/(7*r**2*(-2*M + r))  j_t=0  j_r=0
+1. only non-RW amplitude is G (j_t=j_r=0, G != 0): True
+   gauge vector: xi_t = -2*I*M*omega*h0(r)/(7*(-2*M + r))  xi_r = 2*M*(-2*M*r*Derivative(h0(r), r) + 4*M*h0(r) + r**2*Derivative(h0(r), r) - 3*r*h0(r))/(7*r*(-2*M + r)**2)  xi_S = -2*M*h0(r)/(7*(-2*M + r))
+2. dG[L_xi g] = 0 for every l'=2 component: True (176s)
+   k_RW: G = 0  j_t = 0  j_r = 0
+3. sum w dG[k] = (d*^2+w^2-V_Z) Psi_GI[k]  (off shell): True (290s)
+4. RW formula with G ignored fails (residual != 0): True
+5. Psi_GI = Martel-Poisson form and omega-free: True
+   Psi_GI[k] (operator A, l'=2 component) = 4*M*(-4*M*r*Derivative(h0(r), r) - M*h0(r) + 2*r**2*Derivative(h0(r), r) - 12*r*h0(r))/(7*r*(-2*M + r)*(3*M + 2*r))
+
+l=1 -> l'=2:  H0=-8*M*h0(r)/(3*r**2*(-2*M + r))  H1=-4*M*h1(r)/(3*r**3)  H2=0  K=4*M*h0(r)/(3*r**2*(-2*M + r))  G=4*M*h0(r)/(3*r**2*(-2*M + r))  j_t=0  j_r=0
+1. only non-RW amplitude is G (j_t=j_r=0, G != 0): True
+   gauge vector: xi_t = 2*I*M*omega*h0(r)/(3*(-2*M + r))  xi_r = -2*M*(-2*M*r*Derivative(h0(r), r) + 4*M*h0(r) + r**2*Derivative(h0(r), r) - 3*r*h0(r))/(3*r*(-2*M + r)**2)  xi_S = 2*M*h0(r)/(3*(-2*M + r))
+2. dG[L_xi g] = 0 for every l'=2 component: True (421s)
+   k_RW: G = 0  j_t = 0  j_r = 0
+3. sum w dG[k] = (d*^2+w^2-V_Z) Psi_GI[k]  (off shell): True (522s)
+4. RW formula with G ignored fails (residual != 0): True
+5. Psi_GI = Martel-Poisson form and omega-free: True
+   Psi_GI[k] (operator A, l'=2 component) = -4*M*(-2*M*r*Derivative(h0(r), r) - 8*M*h0(r) + r**2*Derivative(h0(r), r) - 11*r*h0(r))/(9*r*(-2*M + r)*(3*M + 2*r))
+
+ALL CHECKS PASSED (581s)
