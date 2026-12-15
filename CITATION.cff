@@ -9,10 +9,10 @@ authors:
     orcid: "https://orcid.org/0009-0009-1118-1007"
 version: "v1.1.0"
 date-released: "2026-12-15"
-doi: "10.5281/zenodo.25166181"
+doi: "10.5281/zenodo.25166180"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25166181"
+    value: "10.5281/zenodo.25166180"
     description: "Zenodo archive of this release"
 license: [MIT, CC-BY-4.0]
 repository-code: "https://github.com/<github-user>/dcs-kerr-newman-isospectrality"
